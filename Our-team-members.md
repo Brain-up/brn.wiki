@@ -2,16 +2,17 @@ Lets introduce ourselfs:
 * **back-end team**
 1. @ElenaSpb: Elena Moshnikova - project founder, kotlin back-end developer.
 2. @goopnigoop: Andrey Perevozchikov - senior kotlin back-end developer.
-3.
-4.
+3. @RPCEP: Ruben Perez - kotlin back-end developer.
+4. @RiveriRiv: Daria Sovkova - kotlin back-end developer.
 
 * **front-end team**
 1. @H1D: Artem - front-end tech lead, ember developer.
-2. 
-3. @_ : Oleg Dmytriienko - angular developer.
+2. @iki6: Irina - front-end ember developer.
+3. @RudikAleksandr: Rudik Aleksandr - angular developer.
+4. @_ : Oleg Dmytriienko - angular developer.
 
 * **dev-ops team**
-1. @_ : Mikhail Sosnin - devops, scala developer.
+1. @Mikhail-Sosnin: Mikhail Sosnin - devops, scala developer.
 
 
 
