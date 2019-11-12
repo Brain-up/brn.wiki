@@ -4,8 +4,11 @@ Lets introduce ourselfs:
 2. @goopnigoop: Andrey Perevozchikov - senior kotlin back-end developer.
 
 * front-end team
-1. @H1D: Artem - front-end tech lead, ember developer
+1. @H1D: Artem - front-end tech lead, ember developer.
 2. 
+
+* dev-ops team
+1. Mikhail Sosnin - devops, scala developer.
 
 
 
