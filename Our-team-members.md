@@ -6,8 +6,8 @@ Lets introduce ourselfs:
 4. @RiveriRiv: Daria Sovkova - kotlin back-end developer.
 
 * **front-end team**
-1. @H1D: Artem - front-end tech lead, ember developer.
-2. @iki6: Irina - front-end ember developer.
+1. @H1D: Artem Suschev- front-end tech lead, ember developer.
+2. @iki6: Irina Churkina - front-end ember developer.
 3. @RudikAleksandr: Rudik Aleksandr - angular developer.
 4. @_ : Oleg Dmytriienko - angular developer.
 
