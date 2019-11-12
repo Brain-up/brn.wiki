@@ -1,2 +1,4 @@
+Lets introduce ourselfs:
 
-@ElenaSpb: Elena Moshnikova - project founder, kotlin back-end developer
+@ElenaSpb: Elena Moshnikova - project founder, kotlin back-end developer.
+
