@@ -8,10 +8,10 @@ Lets introduce ourselfs:
 * **front-end team**
 1. @H1D: Artem - front-end tech lead, ember developer.
 2. 
-3.
+3. @_ : Oleg Dmytriienko - angular developer.
 
 * **dev-ops team**
-1. Mikhail Sosnin - devops, scala developer.
+1. @_ : Mikhail Sosnin - devops, scala developer.
 
 
 
