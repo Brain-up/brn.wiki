@@ -13,6 +13,6 @@ Lets introduce ourselfs:
 
 * **dev-ops team**
 1. @Mikhail-Sosnin: Mikhail Sosnin - devops, scala developer.
-
+2. Dmitriy Stoyanov - devops
 
 
