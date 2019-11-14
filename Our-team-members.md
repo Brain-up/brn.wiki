@@ -9,7 +9,7 @@ Lets introduce ourselfs:
 1. @H1D: Artem Suschev- front-end tech lead, ember developer.
 2. @iki6: Irina Churkina - front-end ember developer.
 3. @RudikAleksandr: Rudik Aleksandr - angular developer.
-4. @_ : Oleg Dmytriienko - angular developer.
+4. @pandamorphism : Oleg Dmytriienko - angular developer.
 
 * **dev-ops team**
 1. @Mikhail-Sosnin: Mikhail Sosnin - devops, scala developer.
