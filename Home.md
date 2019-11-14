@@ -22,7 +22,9 @@ WE ARE LOOKING FOR:
 Join us, learn something new you want, try your skills, prove yourself, get experience and go ahead!
 
 HOW TO JOIN?
-Just click on “JOIN TEAM” button and we will get in touch with you shortly. Or please email to elena_moshnikova@eapm.com and describe your interests or any questions.   
+Just click on “JOIN TEAM” button and we will get in touch with you shortly. Or please email to elena_moshnikova@eapm.com and describe your interests or any questions.  
+Our project skype chat https://join.skype.com/jxSiWkgwT2x1
+ 
 JIRA
 https://jira.epam.com/jira/secure/RapidBoard.jspa?rapidView=103360&view=planning (for epamers)
 or just https://github.com/Brain-up/brn/issues (for all)
