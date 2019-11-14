@@ -1,6 +1,28 @@
-Last researches in neurobiology show the amazing power of our brain. Leading scientist in this area have already proved the brain plasticity – it is a brain ability to recover and restructure under the influence of outside information input. They show how some special exercises can change damaged brain on physical layer.
-There are many children/people nowadays with the impairment in auditory cognitive abilities (and their amount is increasing over time) on speech understanding layer.
-Between this people and last researches there is steel a big gap unfortunately, special in russian-language society.
-So the main idea of this project is to link this people with such problems/necessities and last science results in this area to help them.
-https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6417420/ science source for this topic
-https://www.youtube.com/watch?v=BMNrFENZ4Rw&list=PL22UXqXsyq0em3CfoSMRfNwWblRM_AnTk  brain plasticity
+ 
+WHAT IS BRN.EPAM.COM? 
+It is a web-application which is now developed to support people with central auditory skills deficit, with or without hearing loss, users of cochlear implant or hearing aids. It may be taken by children older than 7 years, adults/ elderly subjects, or anyone who wants to improve auditory skills and train the brain to listen better. 
+It would contain several series of media exercises (maybe organized like like www.uchi.ru for example).
+ 
+WHAT CHALLENGES YOU CAN GET IN THIS PROJECT
+ We use latest technologies, so there you can acquaint with them, try them and get a useful experience. 
+Server side: Java/Kotlin + Spring boot (rest api for front)
+DB: Postgres 
+Front-end : Ember, Angular (for admin part)
+
+ SCIENCE SOURCE  
+ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6417420/ science source for this topic 
+ https://docs.google.com/document/d/1UKPE9ykj16JG6FZKoxqCoXI6ehWRhyXZnDNxPcaFLWQ/edit  additional description with links to analogs 
+ 
+WE ARE LOOKING FOR:
+1) front-end developers (ember, react or angular ..)
+2) server-side developers Kotlin/Java  to develop new functionality
+3)  DevOps  to make ci cd process
+4) QA engeniers
+5) Creative UX designers for UX research and prototypes testing. Your ideas how to improve user retention are welcome. 
+Join us, learn something new you want, try your skills, prove yourself, get experience and go ahead!
+
+HOW TO JOIN?
+Just click on “JOIN TEAM” button and we will get in touch with you shortly. Or please email to elena_moshnikova@eapm.com and describe your interests or any questions.   
+JIRA
+https://jira.epam.com/jira/secure/RapidBoard.jspa?rapidView=103360&view=planning (for epamers)
+or just https://github.com/Brain-up/brn/issues (for all)
