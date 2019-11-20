@@ -16,4 +16,7 @@ Lets introduce ourselfs:
 1. @Mikhail-Sosnin: Mikhail Sosnin - devops, scala developer.
 2. @DmitriyStoyanov: Dmitriy Stoyanov - devops
 
+* **medcin consultants**
+Ekaterina Garbaruk - candidate of biological Sciences, St. Petersburg Pediatric Medical University's senior researcher
+
 
