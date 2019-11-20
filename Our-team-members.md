@@ -17,6 +17,7 @@ Lets introduce ourselfs:
 2. @DmitriyStoyanov: Dmitriy Stoyanov - devops
 
 * **medcin consultants**
-Ekaterina Garbaruk - candidate of biological Sciences, St. Petersburg Pediatric Medical University's senior researcher
+1. Ekaterina Garbaruk - candidate of biological Sciences, St. Petersburg Pediatric Medical University's senior researcher
+2. 
 
 
