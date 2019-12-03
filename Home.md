@@ -16,13 +16,12 @@ Front-end : Ember, Angular (for admin part)
 WE ARE LOOKING FOR:
 1) front-end developers (ember, react or angular ..)
 2) server-side developers Kotlin/Java  to develop new functionality
-3)  DevOps  to make ci cd process
-4) QA engeniers
-5) Creative UX designers for UX research and prototypes testing. Your ideas how to improve user retention are welcome. 
+3) QA engeniers
+4) Creative UX designers for UX research and prototypes testing. Your ideas how to improve user retention are welcome. 
 Join us, learn something new you want, try your skills, prove yourself, get experience and go ahead!
 
 HOW TO JOIN?
-Just click on “JOIN TEAM” button and we will get in touch with you shortly. Or please email to elena_moshnikova@eapm.com and describe your interests or any questions.  
+Just click on “JOIN TEAM” button and we will get in touch with you shortly. Or please email to elena_moshnikova@epam.com and describe your interests or any questions.  
 Our project skype chat https://join.skype.com/jxSiWkgwT2x1
  
 JIRA
