@@ -14,10 +14,10 @@ Lets introduce ourselfs:
 
 * **dev-ops team**
 1. @Mikhail-Sosnin: Mikhail Sosnin - devops, scala developer.
-2. @DmitriyStoyanov: Dmitriy Stoyanov - devops
+2. @DmitriyStoyanov: Dmitriy Stoyanov - devops.
 
 * **medcin consultants**
-1. Ekaterina Garbaruk - candidate of biological Sciences, St. Petersburg Pediatric Medical University's senior researcher
+1. Ekaterina Garbaruk - candidate of biological Sciences, St. Petersburg Pediatric Medical University's senior researcher (helps us with 1 seria)
 2. 
 
 
