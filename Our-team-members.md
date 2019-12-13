@@ -5,6 +5,7 @@ Lets introduce ourselfs:
 3. @RPCEP: Ruben Perez - kotlin back-end developer.
 4. @RiveriRiv: Daria Sovkova - kotlin back-end developer.
 5. @zinch84: Dmitry Zinkevich - senior kotlin back-end developer.
+6. @odanc: Oleg Dantcaranov - senior java back-end developer.
 
 * **front-end team**
 1. @H1D: Artem Suschev- front-end tech lead, ember developer.
