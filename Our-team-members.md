@@ -2,10 +2,9 @@ Lets introduce ourselfs:
 * **back-end team**
 1. @ElenaSpb: Elena Moshnikova - project founder, kotlin back-end developer.
 2. @goopnigoop: Andrey Perevozchikov - senior kotlin back-end developer.
-3. @RPCEP: Ruben Perez - kotlin back-end developer.
-4. @RiveriRiv: Daria Sovkova - kotlin back-end developer.
-5. @zinch84: Dmitry Zinkevich - senior kotlin back-end developer.
-6. @odanc: Oleg Dantcaranov - senior java back-end developer.
+3. @RiveriRiv: Daria Sovkova - kotlin back-end developer.
+4. @zinch84: Dmitry Zinkevich - senior kotlin back-end developer.
+5. @odanc: Oleg Dantcaranov - senior java back-end developer.
 
 * **front-end team**
 1. @H1D: Artem Suschev- front-end tech lead, ember developer.
@@ -20,5 +19,8 @@ Lets introduce ourselfs:
 * **medcin consultants**
 1. Ekaterina Garbaruk - candidate of biological Sciences, St. Petersburg Pediatric Medical University's senior researcher (helps us with 1 seria)
 2. 
+
+* **left the project**
+@RPCEP: Ruben Perez - kotlin back-end developer.
 
 
