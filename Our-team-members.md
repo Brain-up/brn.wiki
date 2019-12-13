@@ -9,18 +9,20 @@ Lets introduce ourselfs:
 * **front-end team**
 1. @H1D: Artem Suschev- front-end tech lead, ember developer.
 2. @iki6: Irina Churkina - front-end ember developer.
-3. @RudikAleksandr: Rudik Aleksandr - angular developer.
-4. @pandamorphism : Oleg Dmytriienko - angular developer.
 
 * **dev-ops team**
 1. @Mikhail-Sosnin: Mikhail Sosnin - devops, scala developer.
-2. @DmitriyStoyanov: Dmitriy Stoyanov - devops.
+2. @DmitriyStoyanov: Dmitriy Stoyanov - devops, lead of devops team.
 
 * **medcin consultants**
 1. Ekaterina Garbaruk - candidate of biological Sciences, St. Petersburg Pediatric Medical University's senior researcher (helps us with 1 seria)
 2. 
 
-* **left the project**
+* **have left the project**
 @RPCEP: Ruben Perez - kotlin back-end developer.
+
+* **on hold**
+1. @RudikAleksandr: Rudik Aleksandr - angular developer.
+2. @pandamorphism : Oleg Dmytriienko - angular developer.
 
 
