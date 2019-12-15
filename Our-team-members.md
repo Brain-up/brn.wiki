@@ -19,7 +19,7 @@ Lets introduce ourselfs:
 2. 
 
 * **have left the project**
-@RPCEP: Ruben Perez - kotlin back-end developer.
+1. @RPCEP: Ruben Perez - kotlin back-end developer.
 
 * **on hold**
 1. @RudikAleksandr: Rudik Aleksandr - angular developer.
