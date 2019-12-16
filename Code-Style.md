@@ -12,5 +12,5 @@ use $gradlew ktlint to check code style - if this task failed - there is report 
 if $gradlew ktlint task is failed - build project would be also failed so you need to fix code style in any cases
 
 lets not use brackets {} if it is a single line after condition
-if(true)
- println("not use brackets {} if it is a single line after condition")
+> if(true)
+>  println("not use brackets {} if it is a single line after condition")
