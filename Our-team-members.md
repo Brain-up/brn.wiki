@@ -12,11 +12,11 @@ Lets introduce ourselfs:
 
 * **dev-ops team**
 1. @Mikhail-Sosnin: Mikhail Sosnin - devops, scala developer.
-2. @DmitriyStoyanov: Dmitriy Stoyanov - devops, lead of devops team.
+2. @DmitriyStoyanov: Dmitriy Stoyanov - devops, lead of project ci-cd activity.
 
-* **medcin consultants**
-1. Ekaterina Garbaruk - candidate of biological Sciences, St. Petersburg Pediatric Medical University's senior researcher (helps us with 1 seria)
-2. 
+* **medcin/science consultants**
+1. Ekaterina Sergeevna Garbaruk - candidate of biological Sciences, St. Petersburg Pediatric Medical University's senior researcher (helps us with 1, 3, 4 series)
+2. Inna Vasilievna Koroleva - professor of biological Sciences, senior researcher (helps us with 2 series)
 
 * **have left the project**
 1. @RPCEP: Ruben Perez - kotlin back-end developer.
