@@ -1,4 +1,4 @@
-so as our project is Open source, Jetbrains supports us with several license.
+so as our project is Open source, Jetbrains supports us with several licenses.
 
 1. they intend to use them only for active brn contributers, only for brn project.
 2. project owner get it back after a month not working on brn project.
