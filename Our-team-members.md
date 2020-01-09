@@ -15,7 +15,7 @@ Lets introduce ourselfs:
 2. @DmitriyStoyanov: Dmitriy Stoyanov - devops, lead of project ci-cd activity (epam).
 
 * **quality team**
-1. @bacteriofan: Ksenia Stepanova - tester engineer (epam).
+1. @bacteriofan: Ksenia Stepanova - quality engineer (epam).
 
 * **medcin/science consultants**
 1. Ekaterina Sergeevna Garbaruk - candidate of biological Sciences, St. Petersburg Pediatric Medical University's senior researcher (helps us with 1, 3, 4 series)
