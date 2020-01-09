@@ -1,18 +1,21 @@
 Lets introduce ourselfs:
 * **back-end team**
-1. @ElenaSpb: Elena Moshnikova - project founder, kotlin back-end developer.
-2. @goopnigoop: Andrey Perevozchikov - senior kotlin back-end developer.
-3. @RiveriRiv: Daria Sovkova - kotlin back-end developer.
+1. @ElenaSpb: Elena Moshnikova - project founder, kotlin back-end developer (epam).
+2. @goopnigoop: Andrey Perevozchikov - senior kotlin back-end developer (epam).
+3. @RiveriRiv: Daria Sovkova - kotlin back-end developer (epam).
 4. @zinch84: Dmitry Zinkevich - senior kotlin back-end developer.
 5. @odanc: Oleg Dantcaranov - senior java back-end developer.
 
 * **front-end team**
-1. @H1D: Artem Suschev- front-end tech lead, ember developer.
-2. @iki6: Irina Churkina - front-end ember developer.
+1. @H1D: Artem Suschev- front-end tech lead, ember developer (epam).
+2. @iki6: Irina Churkina - front-end ember developer (epam).
 
 * **dev-ops team**
-1. @Mikhail-Sosnin: Mikhail Sosnin - devops, scala developer.
-2. @DmitriyStoyanov: Dmitriy Stoyanov - devops, lead of project ci-cd activity.
+1. @Mikhail-Sosnin: Mikhail Sosnin - devops, scala developer (epam).
+2. @DmitriyStoyanov: Dmitriy Stoyanov - devops, lead of project ci-cd activity (epam).
+
+* **quality team**
+1. @bacteriofan: Ksenia Stepanova - tester engenier (epam).
 
 * **medcin/science consultants**
 1. Ekaterina Sergeevna Garbaruk - candidate of biological Sciences, St. Petersburg Pediatric Medical University's senior researcher (helps us with 1, 3, 4 series)
@@ -22,7 +25,7 @@ Lets introduce ourselfs:
 1. @RPCEP: Ruben Perez - kotlin back-end developer.
 
 * **on hold**
-1. @RudikAleksandr: Rudik Aleksandr - angular developer.
-2. @pandamorphism : Oleg Dmytriienko - angular developer.
+1. @RudikAleksandr: Rudik Aleksandr - angular developer (epam).
+2. @pandamorphism : Oleg Dmytriienko - angular developer (epam).
 
 
