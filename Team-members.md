@@ -9,6 +9,7 @@ Lets introduce ourselfs:
 * **front-end team**
 1. @H1D: Artem Suschev- front-end tech lead, ember developer (epam).
 2. @iki6: Irina Churkina - front-end ember developer (epam).
+3. @LisaTomaeva: Elizoveta Tomaeva - front-end ember developer (epam).
 
 * **dev-ops team**
 1. @Mikhail-Sosnin: Mikhail Sosnin - devops, scala developer (epam).
