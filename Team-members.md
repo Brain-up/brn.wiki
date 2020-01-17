@@ -20,7 +20,7 @@ Lets introduce ourselfs:
 1. @bacteriofan: Ksenia Stepanova - quality engineer (epam).
 
 * **UX designer**
-1. Vladimir Dubrovin - UX designer.
+1. @vova34v: Vladimir Dubrovin - UX designer.
 
 * **Business analysts**
 1. Sergei Ledentsov.
