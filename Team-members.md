@@ -5,6 +5,7 @@ Lets introduce ourselfs:
 3. @RiveriRiv: Daria Sovkova - kotlin back-end developer (epam).
 4. @zinch84: Dmitry Zinkevich - senior kotlin back-end developer.
 5. @odanc: Oleg Dantcaranov - senior java back-end developer.
+6. @Ktoski: Pawel Bol - java back-end developer.
 
 * **front-end team**
 1. @H1D: Artem Suschev- front-end tech lead, ember developer (epam).
@@ -17,6 +18,9 @@ Lets introduce ourselfs:
 
 * **quality team**
 1. @bacteriofan: Ksenia Stepanova - quality engineer (epam).
+
+* **UX designer**
+1. Vladimir Dubrovin - UX designer.
 
 * **medcin/science consultants**
 1. Ekaterina Sergeevna Garbaruk - candidate of biological Sciences, St. Petersburg Pediatric Medical University's senior researcher (helps us with 1, 3, 4 series)
