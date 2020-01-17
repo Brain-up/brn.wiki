@@ -22,6 +22,9 @@ Lets introduce ourselfs:
 * **UX designer**
 1. Vladimir Dubrovin - UX designer.
 
+* **Business analysts**
+1. Sergei Ledentsov.
+
 * **medcin/science consultants**
 1. Ekaterina Sergeevna Garbaruk - candidate of biological Sciences, St. Petersburg Pediatric Medical University's senior researcher (helps us with 1, 3, 4 series)
 2. Inna Vasilievna Koroleva - professor of biological Sciences, senior researcher (helps us with 2 series)
