@@ -23,7 +23,7 @@ Lets introduce ourselfs:
 1. @vova34v: Vladimir Dubrovin - UX designer.
 
 * **Business analysts**
-1. Sergei Ledentsov.
+1. Sergei Ledentsov - Business analist (epam).
 
 * **medcin/science consultants**
 1. Ekaterina Sergeevna Garbaruk - candidate of biological Sciences, St. Petersburg Pediatric Medical University's senior researcher (helps us with 1, 3, 4 series)
