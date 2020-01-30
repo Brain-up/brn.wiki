@@ -5,7 +5,8 @@ Lets introduce ourselfs:
 3. @RiveriRiv: Daria Sovkova - kotlin back-end developer (epam).
 4. @zinch84: Dmitry Zinkevich - senior kotlin back-end developer.
 5. @odanc: Oleg Dantcaranov - senior java back-end developer.
-6. @Ktoski: Pawel Bol - java back-end developer (epam).
+6. @Ktoski: Pawel Bol - java/kotlin back-end developer (epam).
+7. @saim-doruklu: Saim Doruklu - java/kotlin back-end developer (epam).
 
 * **front-end team**
 1. @H1D: Artem Suschev- front-end tech lead, ember developer (epam).
@@ -15,6 +16,9 @@ Lets introduce ourselfs:
 * **dev-ops team**
 1. @Mikhail-Sosnin: Mikhail Sosnin - devops, scala developer (epam).
 2. @DmitriyStoyanov: Dmitriy Stoyanov - devops, lead of project ci-cd activity (epam).
+
+* **dev-ops team**
+1. Denis Verhoturov - project security champion 
 
 * **quality team**
 1. @bacteriofan: Ksenia Stepanova - quality engineer (epam).
