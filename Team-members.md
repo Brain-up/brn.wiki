@@ -17,7 +17,7 @@ Lets introduce ourselfs:
 1. @Mikhail-Sosnin: Mikhail Sosnin - devops, scala developer (epam).
 2. @DmitriyStoyanov: Dmitriy Stoyanov - devops, lead of project ci-cd activity (epam).
 
-* **dev-ops team**
+* **security team**
 1. Denis Verhoturov - project security champion 
 
 * **quality team**
