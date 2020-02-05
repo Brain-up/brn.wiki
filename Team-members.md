@@ -8,10 +8,14 @@ Lets introduce ourselfs:
 6. @Ktoski: Pawel Bol - java/kotlin back-end developer (epam).
 7. @saim-doruklu: Saim Doruklu - java/kotlin back-end developer (epam).
 
-* **front-end team**
+* **front-end ember team**
 1. @H1D: Artem Suschev- front-end tech lead, ember developer (epam).
 2. @iki6: Irina Churkina - front-end ember developer (epam).
 3. @LisaTomaeva: Elizoveta Tomaeva - front-end ember developer (epam).
+4. @Ktoski: Alex Kanunnikov - front-end senior ember developer (epam)
+
+* **front-end angular admin part team**
+1. @JoshuaKeys: Joshua Oguma - front-end angular developer (epam).
 
 * **dev-ops team**
 1. @Mikhail-Sosnin: Mikhail Sosnin - devops, scala developer (epam).
