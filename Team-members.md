@@ -12,7 +12,7 @@ Lets introduce ourselfs:
 1. @H1D: Artem Suschev- front-end tech lead, ember developer (epam).
 2. @iki6: Irina Churkina - front-end ember developer (epam).
 3. @LisaTomaeva: Elizoveta Tomaeva - front-end ember developer (epam).
-4. @Ktoski: Alex Kanunnikov - front-end senior ember developer (epam)
+4. @lifeart: Alex Kanunnikov - front-end senior ember developer (epam).
 
 * **front-end angular admin part team**
 1. @JoshuaKeys: Joshua Oguma - front-end angular developer (epam).
