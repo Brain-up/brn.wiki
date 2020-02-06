@@ -22,7 +22,7 @@ Lets introduce ourselfs:
 2. @DmitriyStoyanov: Dmitriy Stoyanov - devops, lead of project ci-cd activity (epam).
 
 * **security team**
-1. @DenisVerkhoturov: Denis Verhoturov - project security champion 
+1. @DenisVerkhoturov: Denis Verhoturov - project security champion (epam).
 
 * **quality team**
 1. @bacteriofan: Ksenia Stepanova - quality engineer (epam).
