@@ -7,6 +7,9 @@ File upload from frontend looks like following:
 
 
 # Pricing
+
+If one of free solutions is going to be used, nginx might be used to cache static files to decrease number of downloads from cloud. Example nginx configuration : https://github.com/coopernurse/nginx-s3-proxy
+
 ## AWS
 
 https://aws.amazon.com/free/
