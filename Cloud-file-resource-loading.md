@@ -147,7 +147,7 @@ https://docs.aws.amazon.com/AmazonS3/latest/API/sigv4-post-example.html
 3. In postman, run request with title "get signed form" pointing the url to local backend
 4. With the response parameters and a selected file, run postman request "create object"
 5. Run request "list" to see the file is uploaded (public access should be allowed) 
-Example bucket list response from AWS `<ListBucketResult xmlns="http://s3.amazonaws.com/doc/2006-03-01/">`
+5. 1. Example bucket list response from AWS `<ListBucketResult xmlns="http://s3.amazonaws.com/doc/2006-03-01/">`
   `<Name>bucketname</Name>`
   `<Prefix></Prefix>`
   `<Marker></Marker>`
@@ -182,6 +182,49 @@ Example bucket list response from AWS `<ListBucketResult xmlns="http://s3.amazon
     `<StorageClass>STANDARD</StorageClass>`
   `</Contents>`
 `</ListBucketResult>`
+5. 2. Example bucket list response from google cloud `{`
+  `"kind": "storage#objects",`
+  `"items": [`
+    `{`
+      `"kind": "storage#object",`
+      `"id": "bucketname/folder/Screenshot (9).png/1581512882946872",`
+      `"selfLink": "https://www.googleapis.com/storage/v1/b/bucketname/o/bucketname%2FScreenshot%20(9).png",`
+      `"mediaLink": "https://storage.googleapis.com/download/storage/v1/b/bucketname/o/bucketname%2FScreenshot%20(9).png?generation=1581512882946872&alt=media",`
+      `"name": "folder/Screenshot (9).png",`
+      `"bucket": "bucketname",`
+      `"generation": "1581512882946872",`
+      `"metageneration": "1",`
+      `"contentType": "image/png",`
+      `"storageClass": "STANDARD",`
+      `"size": "266509",`
+      `"md5Hash": "D/IBt1dA5nnBcsXQyHA7JA==",`
+      `"crc32c": "/6us+g==",`
+      `"etag": "CLiG4syKzOcCEAE=",`
+      `"timeCreated": "2020-02-12T13:08:02.946Z",`
+      `"updated": "2020-02-12T13:08:02.946Z",`
+      `"timeStorageClassUpdated": "2020-02-12T13:08:02.946Z"`
+    `},`
+    `{`
+      `"kind": "storage#object",`
+      `"id": "bucketname/testfile.jpg/1581611602964030",`
+      `"selfLink": "https://www.googleapis.com/storage/v1/b/bucketname/o/testfile.jpg",`
+      `"mediaLink": "https://storage.googleapis.com/download/storage/v1/b/bucketname/o/testfile.jpg?generation=1581611602964030&alt=media",`
+      `"name": "testfile.jpg",`
+      `"bucket": "bucketname",`
+      `"generation": "1581611602964030",`
+      `"metageneration": "1",`
+      `"contentType": "image/png",`
+      `"storageClass": "STANDARD",`
+      `"size": "266509",`
+      `"md5Hash": "D/IBt1dA5nnBcsXQyHA7JA==",`
+      `"crc32c": "/6us+g==",`
+      `"etag": "CL7cka76zucCEAE=",`
+      `"timeCreated": "2020-02-13T16:33:22.963Z",`
+      `"updated": "2020-02-13T16:33:22.963Z",`
+      `"timeStorageClassUpdated": "2020-02-13T16:33:22.963Z"`
+    `}`
+  `]`
+`} `
 
 # Allowing Public Access
 ## AWS
