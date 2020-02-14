@@ -266,7 +266,10 @@ To allow public access for bucket listing and downloading files,
 >         }
 >     ]
 > }
-
+====
+our project version:
+  { "Version": "2012-10-17", "Statement": [ { "Sid": "PublicRead", "Effect": "Allow", "Principal": "*", "Action": [ "s3:GetObject" ], "Resource": [ "arn:aws:s3:::brain-up/" ] }, { "Sid": "PublicRead", "Effect": "Allow", "Principal": "*", "Action": [ "s3:ListBucket" ], "Resource": [ "arn:aws:s3:::brain-up" ] } ] }
+===
 ## Google Cloud
 
 https://cloud.google.com/storage/docs/access-control/making-data-public
