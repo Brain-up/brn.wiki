@@ -146,8 +146,41 @@ https://docs.aws.amazon.com/AmazonS3/latest/API/sigv4-post-example.html
 2. Start postman and import collection https://www.getpostman.com/collections/a2d0d67b65da48479f0c
 3. In postman, run request with title "get signed form" pointing the url to local backend
 4. With the response parameters and a selected file, run postman request "create object"
-5. Run request "list" to see the file is uploaded (public access should be allowed)
-
+5. Run request "list" to see the file is uploaded (public access should be allowed) Example bucket list response from AWS `<ListBucketResult xmlns="http://s3.amazonaws.com/doc/2006-03-01/">`
+  `<Name>bucketname</Name>`
+  `<Prefix></Prefix>`
+  `<Marker></Marker>`
+  `<MaxKeys>1000</MaxKeys>`
+  `<IsTruncated>false</IsTruncated>`
+  `<Contents>`
+    `<Key>123/</Key>`
+    `<LastModified>2020-02-14T09:02:56.000Z</LastModified>`
+    `<ETag>&quot;d41d8cd98f00b204e9800998ecf8427e&quot;</ETag>`
+    `<Size>0</Size>`
+    `<StorageClass>STANDARD</StorageClass>`
+  `</Contents>`
+  `<Contents>`
+    `<Key>123/456/</Key>`
+    `<LastModified>2020-02-14T09:03:02.000Z</LastModified>`
+    `<ETag>&quot;d41d8cd98f00b204e9800998ecf8427e&quot;</ETag>`
+    `<Size>0</Size>`
+    `<StorageClass>STANDARD</StorageClass>`
+  `</Contents>`
+  `<Contents>`
+    `<Key>123/test.jpeg</Key>`
+    `<LastModified>2020-02-14T09:10:48.000Z</LastModified>`
+    `<ETag>&quot;7ae9191463771fc777ce0e85b276b2be&quot;</ETag>`
+    `<Size>119709</Size>`
+    `<StorageClass>STANDARD</StorageClass>`
+  `</Contents>`
+  `<Contents>`
+    `<Key>test.jpeg</Key>`
+    `<LastModified>2020-02-14T09:02:47.000Z</LastModified>`
+    `<ETag>&quot;7ae9191463771fc777ce0e85b276b2be&quot;</ETag>`
+    `<Size>119709</Size>`
+    `<StorageClass>STANDARD</StorageClass>`
+  `</Contents>`
+`</ListBucketResult>`
 
 # Allowing Public Access
 ## AWS
