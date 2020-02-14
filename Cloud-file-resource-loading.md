@@ -152,9 +152,9 @@ https://docs.aws.amazon.com/AmazonS3/latest/API/sigv4-post-example.html
 # Allowing Public Access
 ## AWS
 
-To allow public access for bucket listing and downloading files, put this in bucket policy in https://s3.console.aws.amazon.com/s3/buckets/bucketname/?region=us-east-2&tab=permissions
-
-More information https://docs.aws.amazon.com/AmazonS3/latest/dev/example-bucket-policies.html#example-bucket-policies-use-case-2
+To allow public access for bucket listing and downloading files,
+1. Change **Block Public Access** setting in https://s3.console.aws.amazon.com/s3/buckets/bucketname/?region=us-east-2&tab=permissions
+2. Add following in **Bucket Policy** (More information https://docs.aws.amazon.com/AmazonS3/latest/dev/example-bucket-policies.html#example-bucket-policies-use-case-2)
 
 > {
 >     "Version": "2012-10-17",
@@ -183,7 +183,6 @@ More information https://docs.aws.amazon.com/AmazonS3/latest/dev/example-bucket-
 >         }
 >     ]
 > }
-
 
 ## Google Cloud
 
