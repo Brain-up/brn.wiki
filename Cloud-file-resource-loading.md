@@ -3,7 +3,7 @@ It is possible to use one of those solutions in the project.
 
 File upload from frontend looks like following:
 
-![uml diagram](https://imgur.com/a/ZQqsHVK)
+![uml diagram](https://i.imgur.com/YWwWBTa.png)
 
 
 # Pricing
