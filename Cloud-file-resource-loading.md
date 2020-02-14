@@ -142,11 +142,11 @@ https://docs.aws.amazon.com/AmazonS3/latest/API/sigv4-post-example.html
 # Manual Testing
 
 
-1- Start project locally
-2- Start postman and import collection https://www.getpostman.com/collections/a2d0d67b65da48479f0c
-3- In postman, run request with title "get signed form" pointing the url to local backend
-4- With the response parameters and a selected file, run postman request "create object"
-5- Run request "list" to see the file is uploaded (public access should be allowed)
+1. Start project locally
+2. Start postman and import collection https://www.getpostman.com/collections/a2d0d67b65da48479f0c
+3. In postman, run request with title "get signed form" pointing the url to local backend
+4. With the response parameters and a selected file, run postman request "create object"
+5. Run request "list" to see the file is uploaded (public access should be allowed)
 
 
 # Allowing Public Access
