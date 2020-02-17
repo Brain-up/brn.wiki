@@ -240,7 +240,7 @@ To allow public access for bucket listing and downloading files,
 
 
 
-  { "Version": "2012-10-17", "Statement": [ { "Sid": "PublicRead", "Effect": "Allow", "Principal": "*", "Action": [ "s3:GetObject" ], "Resource": [ "arn:aws:s3:::bucketname/" ] }, { "Sid": "PublicRead", "Effect": "Allow", "Principal": "*", "Action": [ "s3:ListBucket" ], "Resource": [ "arn:aws:s3:::bucketname" ] } ] }
+  { "Version": "2012-10-17", "Statement": [ { "Sid": "PublicRead", "Effect": "Allow", "Principal": "\*", "Action": [ "s3:GetObject" ], "Resource": [ "arn:aws:s3:::bucketname/" ] }, { "Sid": "PublicRead", "Effect": "Allow", "Principal": "\*", "Action": [ "s3:ListBucket" ], "Resource": [ "arn:aws:s3:::bucketname" ] } ] }
 
 ## Google Cloud
 
