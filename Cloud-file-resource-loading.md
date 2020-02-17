@@ -239,37 +239,9 @@ To allow public access for bucket listing and downloading files,
 2. Add following in **Bucket Policy** (More information https://docs.aws.amazon.com/AmazonS3/latest/dev/example-bucket-policies.html#example-bucket-policies-use-case-2)
 
 
-> {
->     "Version": "2012-10-17",
->     "Statement": [
->         {
->             "Sid": "PublicRead",
->             "Effect": "Allow",
->             "Principal": "*",
->             "Action": [
->                 "s3:GetObject"
->             ],
->             "Resource": [
->                 "arn:aws:s3:::bucketname/*"
->             ]
->         },
->         {
->             "Sid": "PublicRead",
->             "Effect": "Allow",
->             "Principal": "*",
->             "Action": [
->                 "s3:ListBucket"
->             ],
->             "Resource": [
->                 "arn:aws:s3:::bucketname"
->             ]
->         }
->     ]
-> }
-====
-our project version:
-  { "Version": "2012-10-17", "Statement": [ { "Sid": "PublicRead", "Effect": "Allow", "Principal": "*", "Action": [ "s3:GetObject" ], "Resource": [ "arn:aws:s3:::brain-up/" ] }, { "Sid": "PublicRead", "Effect": "Allow", "Principal": "*", "Action": [ "s3:ListBucket" ], "Resource": [ "arn:aws:s3:::brain-up" ] } ] }
-===
+
+  { "Version": "2012-10-17", "Statement": [ { "Sid": "PublicRead", "Effect": "Allow", "Principal": "*", "Action": [ "s3:GetObject" ], "Resource": [ "arn:aws:s3:::bucketname/" ] }, { "Sid": "PublicRead", "Effect": "Allow", "Principal": "*", "Action": [ "s3:ListBucket" ], "Resource": [ "arn:aws:s3:::bucketname" ] } ] }
+
 ## Google Cloud
 
 https://cloud.google.com/storage/docs/access-control/making-data-public
