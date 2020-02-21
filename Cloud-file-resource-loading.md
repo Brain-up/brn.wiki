@@ -87,6 +87,9 @@ If one of these is going to be used, set in application.properties
 
 `cloud.provider=aws`
 
+#credentials.properties will contain accessKeyId and secretAccessKey
+`aws.credentialsPath=someFolder/credentials.properties`
+
 
 ### Cloud specific properties
 ### AWS
@@ -95,9 +98,13 @@ https://docs.aws.amazon.com/AmazonS3/latest/API/sigv4-post-example.html
 
 `# access key id and secret access key are visible in https://console.aws.amazon.com/iam/home#/home -> users -> user -> security credentials`
 
+In credentials.properties
+
 `aws.accessKeyId=AKIAI7KLKATWVCMEKGPA`
 
 `aws.secretAccessKey=AuME0IWCfv2fcHuA6vk*********************`
+
+In application.properties
 
 `aws.region=us-east-2`
 
@@ -110,12 +117,15 @@ https://docs.aws.amazon.com/AmazonS3/latest/API/sigv4-post-example.html
 
 https://kb.selectel.ru/54789216.html
 
+In credentials.properties
+
 `# access key id and secret access key are visible in https://my.selectel.ru/storage/users`
 
 `aws.accessKeyId=111023_Someuser`
 
 `aws.secretAccessKey=w6vbCXbHYV`
 
+In application.properties
 
 `aws.bucketName=epmbrn`
 
@@ -129,11 +139,15 @@ https://kb.selectel.ru/54789216.html
 
 https://docs.aws.amazon.com/AmazonS3/latest/API/sigv4-post-example.html
 
+In credentials.properties
+
 `# access key id and secret are available in https://cloud.ibm.com/iam/serviceids -> service id -> API Keys`
 
-`aws.accessKeyIdIbm=8f638ab50e424d5ebd999edd32876013`
+`aws.accessKeyId=8f638ab50e424d5ebd999edd32876013`
 
-`aws.secretAccessKeyIbm=193ebd53794d29e1517401**************************`
+`aws.secretAccessKey=193ebd53794d29e1517401**************************`
+
+In application.properties
 
 `aws.region=us-south`
 
