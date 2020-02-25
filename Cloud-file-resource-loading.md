@@ -250,11 +250,10 @@ In application.properties
 
 To allow public access for bucket listing and downloading files,
 1. Change **Block Public Access** setting in https://s3.console.aws.amazon.com/s3/buckets/bucketname/?region=us-east-2&tab=permissions
-2. Add following in **Bucket Policy** (More information https://docs.aws.amazon.com/AmazonS3/latest/dev/example-bucket-policies.html#example-bucket-policies-use-case-2)
+2. Add following in **Bucket Policy** setting in https://s3.console.aws.amazon.com/s3/buckets/bucketname/?region=us-east-2&tab=permissions (More information https://docs.aws.amazon.com/AmazonS3/latest/dev/example-bucket-policies.html#example-bucket-policies-use-case-2)
 
 
-
-  { "Version": "2012-10-17", "Statement": [ { "Sid": "PublicRead", "Effect": "Allow", "Principal": "\*", "Action": [ "s3:GetObject" ], "Resource": [ "arn:aws:s3:::bucketname/\*" ] }, { "Sid": "PublicRead", "Effect": "Allow", "Principal": "\*", "Action": [ "s3:ListBucket" ], "Resource": [ "arn:aws:s3:::bucketname" ] } ] }
+  { "Version": "2012-10-17", "Statement": [ { "Sid": "PublicRead", "Effect": "Allow", "Principal": "\*", "Action": [ "s3:GetObject" ], "Resource": [ "arn:aws:s3:::bucketname/\*" ] } ] }
 
 3. Add CORS policy to allow file upload
 `<CORSConfiguration>`
