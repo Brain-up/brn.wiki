@@ -87,8 +87,14 @@ If one of these is going to be used, set in application.properties
 
 `cloud.provider=aws`
 
-#credentials.properties will contain accessKeyId and secretAccessKey
-`aws.credentialsPath=someFolder/credentials.properties`
+To provide credentials, either these two properties should be set from jvm parameters
+-Daws.accessKeyId="someAccessKeyId" -DsecretAccessKey="someSecretKey"
+or
+`aws.credentialsPath=someFolder/credentials.properties` should be set in properties and
+a file with path someFolder/credentials.properties should be created which contains these properties
+aws.accessKeyId="someAccessKeyId"
+aws.secretAccessKey="someSecretKey"
+
 
 
 ### Cloud specific properties
