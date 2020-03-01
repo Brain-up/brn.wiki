@@ -1,13 +1,15 @@
 It is possible to use one of those solutions in the project.
-=======================================
+s =======================================
 cloud controller also works with Google
 it is enough to change cloud.provider=google
 and change parameters in application.properties 
 starting with google:
 google.credentialsPath
 google.projectId
-etc.
-======================================
+etc. 
+To chose proveder before starting:
+cloud.provider=google or cloud.provider=aws
+s ======================================
 File upload from frontend looks like following:
 
 ![uml diagram](https://i.imgur.com/YWwWBTa.png)
