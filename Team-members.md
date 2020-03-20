@@ -7,7 +7,7 @@ Lets introduce ourselfs:
 5. @odanc: Oleg Dantcaranov - senior java back-end developer.
 6. @Ktoski: Pawel Bol - java/kotlin back-end developer (epam).
 7. @saim-doruklu: Saim Doruklu - java/kotlin back-end developer (epam).
-8. @mmelnyk: Mykhailo Melnyk - java/kotlin back-end developer (epam).
+8. @mmelnyk: Mykhailo Melnyk - senior java/kotlin back-end developer (epam).
 
 * **front-end ember main team**
 1. @H1D: Artem Suschev- front-end tech lead, ember developer (epam).
