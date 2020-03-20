@@ -7,6 +7,7 @@ Lets introduce ourselfs:
 5. @odanc: Oleg Dantcaranov - senior java back-end developer.
 6. @Ktoski: Pawel Bol - java/kotlin back-end developer (epam).
 7. @saim-doruklu: Saim Doruklu - java/kotlin back-end developer (epam).
+8. @mmelnyk: Mykhailo Melnyk - java/kotlin back-end developer (epam).
 
 * **front-end ember main team**
 1. @H1D: Artem Suschev- front-end tech lead, ember developer (epam).
@@ -21,11 +22,9 @@ Lets introduce ourselfs:
 1. @Mikhail-Sosnin: Mikhail Sosnin - devops, scala developer (epam).
 2. @DmitriyStoyanov: Dmitriy Stoyanov - devops, lead of project ci-cd activity (epam).
 
-* **security team**
-1. @DenisVerkhoturov: Denis Verhoturov - project security champion (epam).
-
 * **quality team**
 1. @bacteriofan: Ksenia Stepanova - quality engineer (epam).
+2. Natalia Petrovskaia - quality engineer (epam).
 
 * **UX designer**
 1. @vova34v: Vladimir Dubrovin - UX designer.
@@ -39,6 +38,7 @@ Lets introduce ourselfs:
 
 * **have left the project**
 1. @RPCEP: Ruben Perez - kotlin back-end developer.
+2. @DenisVerkhoturov: Denis Verhoturov - project security champion (epam).
 
 * **on hold**
 1. @RudikAleksandr: Rudik Aleksandr - angular developer (epam).
