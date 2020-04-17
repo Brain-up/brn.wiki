@@ -13,3 +13,6 @@ if $gradlew ktlint task is failed - build project would be also failed so you ne
 lets not use extra brackets {} if it is a single line after condition
 > if(true)
 >  println("not use brackets {} if it is a single line after condition")
+
+lets not use extra lines between code lines - fun would be shotter and more readable. 
+use it in very random cases, whan you really have to mark different semantic code blocks - but remember, that you can separate semantic code blocks in different funs, as uncle Bob says. let's follow his approach and make code locanical, shorter and readable. 
