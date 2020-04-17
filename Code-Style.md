@@ -11,6 +11,8 @@ then set Use single name import
 use $gradlew ktlint to check code style - if this task failed - there is report in build\reports\ktlint where you can find what is wrong and fix it manually or you can use $gradlew ktlintFormat to fix it automatically
 if $gradlew ktlint task is failed - build project would be also failed so you need to fix code style in any cases
 
-lets not use brackets {} if it is a single line after condition
+lets not use extra brackets {} if it is a single line after condition
 > if(true)
 >  println("not use brackets {} if it is a single line after condition")
+
+lets not use extra lines between code lines, so fun be more shotter. use it very random, please.
