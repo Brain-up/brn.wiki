@@ -3,7 +3,6 @@ Set Kotlin code style (https://kotlinlang.org/docs/reference/coding-conventions.
 
 To verify that your code is formatted according to the style guide, go to the inspection settings and enable the "Kotlin | Style issues | File is not formatted according to project settings" inspection. Additional inspections that verify other issues described in the style guide (such as naming conventions) are enabled by default.
 
-
 then set Use single name import
 
            Always Use Ctrl+Alt+l after change classes before commit!
@@ -14,5 +13,3 @@ if $gradlew ktlint task is failed - build project would be also failed so you ne
 lets not use extra brackets {} if it is a single line after condition
 > if(true)
 >  println("not use brackets {} if it is a single line after condition")
-
-lets not use extra lines between code lines, so fun be more shotter. use it very random, please.
