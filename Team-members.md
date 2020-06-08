@@ -19,7 +19,7 @@ Lets introduce ourselfs:
 1. @JoshuaKeys: Joshua Oguma - front-end angular developer (epam, Ukraina, Kiev).
 
 * **dev-ops team**
-1. @Mikhail-Sosnin: Mikhail Sosnin - devops, scala developer (epam, ).
+1. @Mikhail-Sosnin: Mikhail Sosnin - devops, scala developer (epam, Russia, SPb).
 2. @DmitriyStoyanov: Dmitriy Stoyanov - devops, lead of project ci-cd activity (epam, Minsk).
 
 * **quality team**
