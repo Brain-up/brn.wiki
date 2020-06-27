@@ -5,15 +5,16 @@ Lets introduce ourselfs:
 3. @RiveriRiv: Daria Sovkova - kotlin back-end developer (epam, Russia, SPb).
 4. @zinch84: Dmitry Zinkevich - senior kotlin back-end developer (Estonia, Tallin).
 5. @odanc: Oleg Dantcaranov - senior java back-end developer (Russia, SPb).
-6. @saim-doruklu: Saim Doruklu - java/kotlin back-end developer (epam, Poland, Krakow).
-7. @mmelnyk: Mykhailo Melnyk - senior java/kotlin back-end developer (epam, Ukraina, Kiev).
+6. @saim-doruklu: Saim Doruklu - kotlin back-end developer (epam, Poland, Krakow).
+7. @mmelnyk: Mykhailo Melnyk - senior kotlin back-end developer (epam, Ukraina, Kiev).
+8. @mike050210: Miguel Osorio - kotlin back-end developer (epam, Mexico).
+9. @SiestaVie: Viktoriia Matviienko - kotlin back-end developer (epam, Russia, SPb).
 
 * **front-end ember main team**
-1. @H1D: Artem Suschev- front-end tech lead, ember developer (epam, Russia, SPb).
+1. @lifeart: Alex Kanunnikov - front-end tech lead, front-end senior ember developer (epam, Russia, SPb).
 2. @iki6: Irina Churkina - front-end ember developer (epam, Russia, SPb).
 3. @LisaTomaeva: Elizoveta Tomaeva - front-end ember developer (epam, Russia, SPb).
-4. @lifeart: Alex Kanunnikov - front-end senior ember developer (epam, Russia, SPb).
-5. Egor Shnel - front-end developer (epam, Russia, SPb).
+4. @Egor-Shnel: Egor Shnel - front-end developer (epam, Russia, SPb).
 
 * **front-end angular admin part team**
 1. @JoshuaKeys: Joshua Oguma - front-end angular developer (epam, Ukraina, Kiev).
@@ -25,21 +26,24 @@ Lets introduce ourselfs:
 * **quality team**
 1. @bacteriofan: Ksenia Stepanova - quality engineer (epam, Russia, SPb).
 2. Natalia Petrovskaia - quality engineer (epam, Russia, SPb).
+3. Anna Derevyanko - quality engineer (Russia, SPb).
 
 * **UX designer**
-1. @vova34v: Vladimir Dubrovin - UX designer.
-2. Tatyana Rode (Minsk).
-3. Vilena Vorobyova (epam, Minsk).
+1. Tatyana Rode (Minsk).
+2. Vilena Vorobyova (epam, Minsk).
+
+* **medcin/science consultants**
+1. Ekaterina Sergeevna Garbaruk - candidate of biological Sciences, St. Petersburg Pediatric Medical University's senior researcher (helps us with 1, 3, 4 series), Russia, SPb..
+2. Inna Vasilievna Koroleva - professor of biological Sciences, senior researcher (helps us with 2 series), Russia, SPb.
+3. Proshyna Lyubov Aleksandrovna.  Speech therapist RNPC of otorhinolaryngology (helps us with configuration 1 series), Minsk.
 
 * **Business analysts**
 1. Sergei Ledentsov - Business analist (Russia, SPb, epam).
 
-* **medcin/science consultants**
-1. Ekaterina Sergeevna Garbaruk - candidate of biological Sciences, St. Petersburg Pediatric Medical University's senior researcher (helps us with 1, 3, 4 series)
-2. Inna Vasilievna Koroleva - professor of biological Sciences, senior researcher (helps us with 2 series)
-
 * **have left the project**
 1. @RPCEP: Ruben Perez - kotlin back-end developer.
+2. @H1D: Artem Suschev- front-end tech lead, ember developer (epam, Russia, SPb).
+3. @vova34v: Vladimir Dubrovin - UX designer.
 
 * **on hold**
 1. @RudikAleksandr: Rudik Aleksandr - angular developer (epam).
