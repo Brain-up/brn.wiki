@@ -8,7 +8,7 @@ Lets introduce ourselfs:
 6. @saim-doruklu: Saim Doruklu - kotlin back-end developer (epam, Poland, Krakow).
 7. @mmelnyk: Mykhailo Melnyk - senior kotlin back-end developer (epam, Ukraina, Kiev).
 8. @mike050210: Miguel Osorio - kotlin back-end developer (epam, Mexico).
-9. @SiestaVie: Viktoriia Matviienko - kotlin back-end developer (epam, Russia, SPb).
+9. @SiestaVie: Viktoriia Matviienko - junior kotlin back-end developer (epam, Russia, SPb).
 
 * **front-end ember main team**
 1. @lifeart: Alex Kanunnikov - front-end tech lead, front-end senior ember developer (epam, Russia, SPb).
