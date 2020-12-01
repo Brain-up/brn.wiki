@@ -15,6 +15,7 @@ Lets introduce ourselfs:
 2. @iki6: Irina Churkina - front-end ember developer (epam, Russia, SPb).
 3. @LisaTomaeva: Elizoveta Tomaeva - front-end ember developer (epam, Russia, SPb).
 4. @Egor-Shnel: Egor Shnel - front-end developer (epam, Russia, SPb).
+5. @AlexFil1983: Aleksei Filatov - front-end developer (epam, Russia, SPb).
 
 * **front-end angular admin part team**
 1. @JoshuaKeys: Joshua Oguma - front-end angular developer (epam, Ukraina, Kiev).
