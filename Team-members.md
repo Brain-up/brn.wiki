@@ -9,10 +9,8 @@ Lets introduce ourselfs:
 
 * **front-end ember main team**
 1. @lifeart: Alex Kanunnikov - front-end tech lead, front-end senior ember developer (Epam, Russia, SPb).
-2. @iki6: Irina Churkina - front-end ember developer (Epam, Russia, SPb).
-3. @LisaTomaeva: Elizoveta Tomaeva - front-end ember developer (Epam, Russia, SPb).
-4. @Egor-Shnel: Egor Shnel - front-end developer (Epam, Russia, SPb).
-5. @AlexFil1983: Aleksei Filatov - front-end developer (Epam, Russia, SPb).
+2. @Egor-Shnel: Egor Shnel - front-end developer (Epam, Russia, SPb).
+3. @AlexFil1983: Aleksei Filatov - front-end developer (Epam, Russia, SPb).
 
 * **front-end angular admin part team**
 1. @JoshuaKeys: Joshua Oguma - front-end angular developer (Epam, Ukraina, Kiev).
@@ -44,6 +42,8 @@ Lets introduce ourselfs:
 4. @RiveriRiv: Daria Sovkova - kotlin back-end developer (Epam, Russia, SPb).
 5. @zinch84: Dmitry Zinkevich - senior kotlin back-end developer (Estonia, Tallin).
 6. @odanc: Oleg Dantcaranov - senior java back-end developer (Russia, SPb).
+7. @iki6: Irina Churkina - front-end ember developer (Epam, Russia, SPb).
+8. @LisaTomaeva: Elizoveta Tomaeva - front-end ember developer (Epam, Russia, SPb).
 
 * **on hold**
 1. @pandamorphism : Oleg Dmytriienko - angular developer.
