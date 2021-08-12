@@ -1,12 +1,12 @@
 instead of Java version 
-@NotNull
-Integer someInt;
+    @NotNull
+    Integer someInt;
 
 Kotlin validation variant looks like:
-@field:NotNull
-var text: String,
+    @field:NotNull
+    var text: String,
 
-### 1. Validation fields with type Int/Long: 
+### 1. Validation fields with type **Int/Long**: 
 Kotlin data class and Bean validation: @NotNull on Long/Int fields does not work as predict.
 (as described here https://stackoverflow.com/questions/49896933/kotlin-data-class-and-bean-validation-notnull-on-long-fields-does-not-work)
 
@@ -23,7 +23,7 @@ this variant:
 By making the field nullable, you're allowing it to be constructed, so that the JSR 303 validation can run on the object.
 As validator doesn't run until the object is constructed.
 
-### 2. Validation fields with type **String **use template like: 
+### 2. Validation fields with type **String** use template like: 
 
     @field:NotEmpty(message = "{validation.field.fullName.empty}")
     val name: String
