@@ -1,3 +1,11 @@
+instead of Java version 
+@NotNull
+Integer someInt;
+
+Kotlin validation variant looks like:
+@field:NotNull
+var text: String,
+
 ### 1. Validation fields with type Int/Long: 
 Kotlin data class and Bean validation: @NotNull on Long fields does not work 
 as described here https://stackoverflow.com/questions/49896933/kotlin-data-class-and-bean-validation-notnull-on-long-fields-does-not-work
