@@ -27,7 +27,7 @@ As validator doesn't run until the object is constructed.
 
     @field:NotEmpty(message = "{validation.field.fullName.empty}")
     val name: String
-
+-----------------------
     @field:NotBlank(message = "{validation.field.email.blank}")
     @field:Email(message = "{validation.field.email.invalid-format}")
     @field:Pattern(
@@ -35,7 +35,7 @@ As validator doesn't run until the object is constructed.
         message = "{validation.field.email.invalid-format.cyrillic.not.allowed}"
     )
     val email: String,
-
+------------------------
     @field:NotBlank(message = "{validation.field.password.blank}")
     @field:Size(min = 4, max = 20, message = "{validation.field.password.invalid-format}")
     var password: String,
