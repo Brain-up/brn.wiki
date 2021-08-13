@@ -34,3 +34,8 @@ As validator doesn't run until the object is constructed.
     @field:NotBlank(message = "{validation.field.password.blank}")
     @field:Size(min = 4, max = 20, message = "{validation.field.password.invalid-format}")
     var password: String,
+
+### 3. Validation fields with Time/Date types works correct, like
+
+    @field:NotNull
+    var startTime: LocalDateTime,
