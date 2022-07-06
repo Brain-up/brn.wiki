@@ -2,31 +2,34 @@ https://awclub.atlassian.net/wiki/spaces/EPMLABSBRN/pages/4489236/Detail+daily+s
 
 Detail daily statistic
 
+package com.epam.brn.dto.statistic
+
 data class UserDailyDetailStatisticsDto(
 
-/** Name of series */
-var seriesName: String,
+    /** Name of series */
+    val seriesName: String,
 
-/** Count of unique done exercises. */
-var uniqueDoneExercises: Int,
+    /** Count of all done exercises. */
+    val allDoneExercises: Int,
 
- /** Repetiotion count of done exercises */
-var repeatitionExercisesCount: Int,
+    /** Count of unique done exercises. */
+    val uniqueDoneExercises: Int,
 
-/** Count of success exercise from first time */
-var doneExercisesSuccessfullyFromFirstTime: Int,
+    /** Count of success exercise from first time */
+    val doneExercisesSuccessfullyFromFirstTime: Int,
 
-/** Count listened words in a day*/
-var listenWordsCount: Int
-)
+    /** Repeated exercises count */
+    val repeatedExercises: Int,
 
- 
+    /** Count listened words in a day*/
+    val listenWordsCount: Int
+) 
 
 Technical info about calculation.
 
 1. uniqueDoneExercises - count of unique records by key exerciseIds in input data. 
 
-2. repeatitionExercisesCount - count of repetitions of done exercises. 
+2. repeatedExercises- count of repetitions of done exercises. 
 
 may be calculation countOfAllStudyHistoriesInADay minus doneExercisesSuccessfullyFromFirstTime
 
