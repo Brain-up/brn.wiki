@@ -14,16 +14,19 @@ Front-end : Ember, Angular (for admin part)
  https://docs.google.com/document/d/1UKPE9ykj16JG6FZKoxqCoXI6ehWRhyXZnDNxPcaFLWQ/edit  additional description with links to analogs 
  
 WE ARE LOOKING FOR:
-1) front-end developers (ember, react or angular ..)
-2) server-side developers Kotlin/Java  to develop new functionality
-3) QA engeniers
-4) Creative UX designers for UX research and prototypes testing. Your ideas how to improve user retention are welcome. 
+Front-end developers: Ember, Angular.
+Server-side developers: Kotlin and Java. Components, REST and algorithms.
+IoS developers.
+Android developers.
+DevOps: Continuous integration and delivery.
+UX: Creative designers for UX research and prototype testing. Your ideas how to improve user retention are welcome.
+Paintest: for creation pictures for exercises.
+Sign language specialist to create/improve content.
+QA engineers.
 Join us, learn something new you want, try your skills, prove yourself, get experience and go ahead!
 
 HOW TO JOIN?
-Just click on “JOIN TEAM” button and we will get in touch with you shortly. Or please email to elena_moshnikova@epam.com and describe your interests or any questions.  
-Our project skype chat https://join.skype.com/jxSiWkgwT2x1
+You can write directly in Telegram to Elena Moshnikova (project founder and tech lead) https://t.me/ElenaLovesSpb
  
-JIRA
-https://jira.epam.com/jira/secure/RapidBoard.jspa?rapidView=103360&view=planning (for epamers)
-or just https://github.com/Brain-up/brn/issues (for all)
+ISSUES
+https://github.com/Brain-up/brn/issues (for all)
