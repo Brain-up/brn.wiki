@@ -14,15 +14,15 @@ Front-end : Ember, Angular (for admin part)
  https://docs.google.com/document/d/1UKPE9ykj16JG6FZKoxqCoXI6ehWRhyXZnDNxPcaFLWQ/edit  additional description with links to analogs 
  
 WE ARE LOOKING FOR:
-Front-end developers: Ember, Angular.
-Server-side developers: Kotlin and Java. Components, REST and algorithms.
-IoS developers.
-Android developers.
-DevOps: Continuous integration and delivery.
-UX: Creative designers for UX research and prototype testing. Your ideas how to improve user retention are welcome.
-Paintest: for creation pictures for exercises.
-Sign language specialist to create/improve content.
-QA engineers.
+* Front-end developers: Ember, Angular.
+* Server-side developers: Kotlin and Java. Components, REST and algorithms.
+* IoS developers.
+* Android developers.
+* DevOps: Continuous integration and delivery.
+* UX: Creative designers for UX research and prototype testing. Your ideas how to improve user retention are welcome.
+* Paintest: for creation pictures for exercises.
+* Sign language specialist to create/improve content.
+* QA engineers.
 Join us, learn something new you want, try your skills, prove yourself, get experience and go ahead!
 
 HOW TO JOIN?
