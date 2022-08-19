@@ -8,7 +8,7 @@
 * company: string
 * contributions: number
 
-## 1. Contributor:
+## 2. Contributor:
 * id: number
 * name: string
 * description: string
@@ -23,7 +23,7 @@
 * contribution: int // how much tasks/contribution efforts were done
 * contacts // List of contacts (should get from Contact table)
 
-## 2. Contact
+## 3. Contact
 * id: number
 * type: [EMAIL, PHONE, TELEGRAM]
 * value: string
