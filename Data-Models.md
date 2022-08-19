@@ -1,4 +1,4 @@
-## 1. GithubUser
+## 1. GithubUser: // users which are getting by auto job from our github project
 * id: number
 * login: string
 * name: string
@@ -8,7 +8,7 @@
 * company: string
 * contributions: number
 
-## 2. Contributor:
+## 2. Contributor: // our project contributors: developers (are getting from github repo), surdo/speech specialists which are adding in admin application
 * id: number
 * name: string
 * description: string
