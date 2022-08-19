@@ -1,18 +1,30 @@
+## 1. GithubUser
+* id: number
+* login: string
+* name: string
+* email: string
+* avatarUrl: string
+* bio: string
+* company: string
+* contributions: number
+
 ## 1. Contributor:
-* id
-* contactId
-* name
-* description
-* company
-* name_en
-* description_en
-* company_en
-* type [developer, surdo]
-* pictureUrl
-* githubId
-* active: true, false
+* id: number
+* name: string
+* description: string
+* company: string
+* name_en: string
+* description_en: string
+* company_en: string
+* type [DEVELOPER, SPECIALIST]
+* picture_url: string
+* github_user_id // link to GitHubUser
+* active: boolean [true, false]
 * contribution: int // how much tasks/contribution efforts were done
+* contacts // List of contacts (should get from Contact table)
 
 ## 2. Contact
-* type
-* text
+* id: number
+* type: [EMAIL, PHONE, TELEGRAM]
+* value: string
+* contributor_id // link to Contributor
