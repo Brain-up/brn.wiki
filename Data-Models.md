@@ -16,7 +16,7 @@
 * name_en: string
 * description_en: string
 * company_en: string
-* type [DEVELOPER, SPECIALIST]
+* type [DEVELOPER, SPECIALIST,DESIGNER, QA, OTHER]
 * picture_url: string
 * github_user_id // link to GitHubUser
 * active: boolean [true, false]
