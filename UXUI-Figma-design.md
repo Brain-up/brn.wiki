@@ -9,7 +9,8 @@ Figma Resources
 
 [Mobile BrainUp.fig](http://awclub.atlassian.net/wiki/download/attachments/2130506/Mobile%20BrainUp.fig?version=1&modificationDate=1639641724908&cacheVersion=1&api=v2) Local file
 
-[Admin UI](https://www.figma.com/file/eIFeJfm0aiuXVCulmtAmSv/Admin-BrainUp?node-id=2%3A4779) 
+[Admin UI 1part](https://www.figma.com/file/eIFeJfm0aiuXVCulmtAmSv/Admin-BrainUp?node-id=2%3A4779) 
+[Admin UI 2part](https://www.figma.com/file/dEn8jfXictsqStAblxHzn6/Admin-BrainUp-2022?node-id=1703%3A12817)
 
 Prototypes
 [Clickable Web](https://www.figma.com/proto/WAn6bQ0qYiOxBDVyXobgpS/Web-BrainUp?page-id=3760%3A2163&node-id=3790%3A824&viewport=2713%2C-3501%2C0.5&scaling=min-zoom)
