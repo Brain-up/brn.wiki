@@ -1,6 +1,6 @@
 1. MR life cycle:
-* MR should have title like `EPMLABSBRN-#TaskNumber #Task_Title`
-and description like `EPMLABSBRN-#TaskNumber #Task_Title what was really done in this MR`
+* MR should have title like `#TaskNumber #Task_Title`
+and description like `#TaskNumber #Task_Title what was really done in this MR`
 * after create MR - place it in team chat.
 * after approve team members team lead should merge MR or those on whom it is assignee.
 * descuss all ideas about MR in MR comments, please.
