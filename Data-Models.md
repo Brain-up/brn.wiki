@@ -1,3 +1,8 @@
+Kotlin & JPA work together (https://www.baeldung.com/kotlin/jpa)
+1. To use JPA, the entity classes need a constructor without parameters.
+By default, the Kotlin classes don’t have it, and to generate them we’ll need to use the [jpa-plugin](https://kotlinlang.org/docs/reference/compiler-plugins.html#jpa-support) kotlin-maven-noarg
+2.
+
 ## 1. GithubUser: // users which are getting by auto job from our github project
 * id: number
 * login: string
