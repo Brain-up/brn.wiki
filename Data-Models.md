@@ -3,14 +3,15 @@ Kotlin & JPA work together (https://www.baeldung.com/kotlin/jpa)
 By default, the Kotlin classes don’t have it, and to generate them we’ll need to use the [jpa-plugin](https://kotlinlang.org/docs/reference/compiler-plugins.html#jpa-support) kotlin-maven-noarg
 2. Make sure to place the id attribute in last place as it is optional and auto-generate
 3. Entity example
-@Entity
-class Person(
-    @Column(nullable = false)
-    val name: String,
-    @Id
-    @GeneratedValue(strategy = GenerationType.IDENTITY)
-    val id: Int?=null,
-)
+
+_@Entity_
+_class Person(_
+    _@Column(nullable = false)_
+    _val name: String,_
+    _@Id_
+    _@GeneratedValue(strategy = GenerationType.IDENTITY)_
+    _val id: Int?=null,_
+_)_
 
 ## 1. GithubUser: // users which are getting by auto job from our github project
 * id: number
