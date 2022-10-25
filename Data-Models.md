@@ -1,9 +1,10 @@
-Kotlin & JPA work together (https://www.baeldung.com/kotlin/jpa)
+## Kotlin & JPA work together (https://www.baeldung.com/kotlin/jpa)
 1. To use JPA, the **entity classes need a constructor without parameters**.
 By default, the Kotlin classes don’t have it, and to generate them we’ll need to use the [jpa-plugin](https://kotlinlang.org/docs/reference/compiler-plugins.html#jpa-support) kotlin-maven-noarg
 2. Make sure to place the **id** attribute in last place as it is optional and auto-generate.
 3. **We do not use Kotlin Data Classes as JPA entities**.
 This is mostly because of the complex interactions between the JPA world and those default implementations provided by the Kotlin compiler for each data class.
+Most JPA entities contain at least one generated value — for example, auto-generated identifiers. This means that some properties are generated only after we persist them into the database. So, the calculated equals and hashCode are different before and after persistence, as some properties used during equals and hashCode calculations are generated after persistence.
 4. Entity example
 
 ![image](https://user-images.githubusercontent.com/15213856/197711505-531c4aeb-29a7-4ebb-8d05-243bcaeacb29.png)
