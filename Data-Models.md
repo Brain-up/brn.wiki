@@ -4,7 +4,8 @@ By default, the Kotlin classes don’t have it, and to generate them we’ll nee
 2. Make sure to place the **id** attribute in last place as it is optional and auto-generate.
 3. **We do not use Kotlin Data Classes as JPA entities**.
 This is mostly because of the complex interactions between the JPA world and those default implementations provided by the Kotlin compiler for each data class.
-4. Entity example2
+4. Entity example
+
 ![image](https://user-images.githubusercontent.com/15213856/197711505-531c4aeb-29a7-4ebb-8d05-243bcaeacb29.png)
 
 ## 1. GithubUser: // users which are getting by auto job from our github project
