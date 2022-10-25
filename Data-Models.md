@@ -1,7 +1,16 @@
 Kotlin & JPA work together (https://www.baeldung.com/kotlin/jpa)
 1. To use JPA, the entity classes need a constructor without parameters.
 By default, the Kotlin classes don’t have it, and to generate them we’ll need to use the [jpa-plugin](https://kotlinlang.org/docs/reference/compiler-plugins.html#jpa-support) kotlin-maven-noarg
-2.
+2. Make sure to place the id attribute in last place as it is optional and auto-generate
+3. Entity example
+@Entity
+class Person(
+    @Column(nullable = false)
+    val name: String,
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    val id: Int?=null,
+)
 
 ## 1. GithubUser: // users which are getting by auto job from our github project
 * id: number
