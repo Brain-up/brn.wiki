@@ -5,33 +5,16 @@ By default, the Kotlin classes don’t have it, and to generate them we’ll nee
 3. **We do not use Kotlin Data Classes as JPA entities**.
 This is mostly because of the complex interactions between the JPA world and those default implementations provided by the Kotlin compiler for each data class.
 4. Entity example2
-/** Name of series */
-val seriesName: String,
 
-/** Count of all done exercises. */
-val allDoneExercises: Int,
+* @Entity
+* class Person(
+*     @Column(nullable = false)
+*     val name: String,
+*     @Id
+*     @GeneratedValue(strategy = GenerationType.IDENTITY)
+*     val id: Int?=null,
+* )
 
-/** Count of unique done exercises. */
-val uniqueDoneExercises: Int,
-
-/** Count of success exercise from first time */
-val doneExercisesSuccessfullyFromFirstTime: Int,
-
-/** Repeated exercises count */
-val repeatedExercises: Int,
-
-/** Count listened words in a day*/
-val listenWordsCount: Int
-<{
-@Entity
-class Person(
-    @Column(nullable = false)
-    val name: String,
-    @Id
-    @GeneratedValue(strategy = GenerationType.IDENTITY)
-    val id: Int?=null,
-)
-}>
 ## 1. GithubUser: // users which are getting by auto job from our github project
 * id: number
 * login: string
