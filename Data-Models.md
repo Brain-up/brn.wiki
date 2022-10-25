@@ -6,8 +6,8 @@ By default, the Kotlin classes don’t have it, and to generate them we’ll nee
 This is mostly because of the complex interactions between the JPA world and those default implementations provided by the Kotlin compiler for each data class.
 4. Entity example2
 
-* @Entity
-class Person(
+# @Entity
+# class Person(
 @Column(nullable = false)
 val name: String,
 @Id
