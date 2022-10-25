@@ -7,13 +7,13 @@ This is mostly because of the complex interactions between the JPA world and tho
 4. Entity example2
 
 * @Entity
-* class Person(
-*     @Column(nullable = false)
-*     val name: String,
-*     @Id
-*     @GeneratedValue(strategy = GenerationType.IDENTITY)
-*     val id: Int?=null,
-* )
+class Person(
+@Column(nullable = false)
+val name: String,
+@Id
+@GeneratedValue(strategy = GenerationType.IDENTITY)
+val id: Int?=null,
+)
 
 ## 1. GithubUser: // users which are getting by auto job from our github project
 * id: number
