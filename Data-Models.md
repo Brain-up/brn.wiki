@@ -8,8 +8,8 @@ This is mostly because of the complex interactions between the JPA world and tho
 3.2 The Kotlin compiler generates the default method implementations based on all properties of a data class. When we’re using data classes for JPA entities, some of those properties might be a lazy association with the target entity.
 So sometimes a harmless call to toString(), equals(), or hashCode() might issue a few more queries to load the lazy associations. This may hurt the performance, especially when we don’t even need to fetch those associations
 4. Entity example:
-
 ![image](https://user-images.githubusercontent.com/15213856/197711505-531c4aeb-29a7-4ebb-8d05-243bcaeacb29.png)
+5. add toString()
 
 ## 1. GithubUser: // users which are getting by auto job from our github project
 * id: number
