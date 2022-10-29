@@ -14,12 +14,12 @@ So sometimes a harmless call to toString(), equals(), or hashCode() might issue 
 ## 1. GithubUser: // users which are getting by auto job from our github project
 * id: number
 * login: string
-* name: string
-* email: string
+* name: string (maybe empty)
+* email: string 
 * avatarUrl: string
-* bio: string
+* bio: string (means description)
 * company: string
-* contributions: number
+* contributions: number (commit count)
 
 ## 2. Contributor: // our project contributors: developers (are getting from github repo), surdo/speech specialists which are adding in admin application
 * id: number
