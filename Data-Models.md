@@ -10,6 +10,8 @@ So sometimes a harmless call to toString(), equals(), or hashCode() might issue 
 4. Entity example:
 ![image](https://user-images.githubusercontent.com/15213856/197711505-531c4aeb-29a7-4ebb-8d05-243bcaeacb29.png)
 5. add toString()
+6. do not add hashCode & equals
+7. use list instead of set
 
 ## 1. GithubUser: // users which are getting by auto job from our github project
 * id: number
