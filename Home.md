@@ -30,3 +30,5 @@ You can write directly in Telegram to Elena Moshnikova (project founder and tech
  
 ISSUES
 https://github.com/Brain-up/brn/issues (for all)
+
+![image](https://github.com/Brain-up/brn/assets/15213856/e4e3feb9-7cf5-45a2-a945-cba92ccc8afb)
