@@ -1,9 +1,7 @@
-## current pipe line
+## Current pipe line
 https://github.com/Brain-up/brn/actions/workflows/docker-build-push-redeploy.yml 
 
-## Steps for run server in selectel
-
-Little action plan:
+## Steps for run new server in selectel. Little action plan:
 
 *  Create new server brain-up-new on vds.selectel.ru - Created with ubuntu 22.04 64bit. 512MB Memory / 20GB SSD / 1CPU
 *  Install docker
