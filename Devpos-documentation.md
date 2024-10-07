@@ -15,11 +15,11 @@ https://github.com/Brain-up/brn/actions/workflows/docker-build-push-redeploy.yml
 
 ## See app logs
 go to server with command
-docker ps -a
+`docker ps -a`
 what containers are run
 
 Then
-docker logs brn
+`docker logs brn`
 to see back logs by the container brn name  
 
 
