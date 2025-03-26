@@ -1,17 +1,13 @@
  
-WHAT IS BRN.EPAM.COM? 
+WHAT IS www.brainup.site  ? 
 It is a web-application which is now developed to support people with central auditory skills deficit, with or without hearing loss, users of cochlear implant or hearing aids. It may be taken by children older than 7 years, adults/ elderly subjects, or anyone who wants to improve auditory skills and train the brain to listen better. 
 It would contain several series of media exercises (maybe organized like like www.uchi.ru for example).
  
 WHAT CHALLENGES YOU CAN GET IN THIS PROJECT
- We use latest technologies, so there you can acquaint with them, try them and get a useful experience. 
-Server side: Java/Kotlin + Spring boot (rest api for front)
+We use latest technologies, so there you can acquaint with them, try them and get a useful experience. 
+Server side: Kotlin + Spring boot (rest api for front)
 DB: Postgres 
-Front-end : Ember, Angular (for admin part)
-
- SCIENCE SOURCE  
- https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6417420/ science source for this topic 
- https://docs.google.com/document/d/1UKPE9ykj16JG6FZKoxqCoXI6ehWRhyXZnDNxPcaFLWQ/edit  additional description with links to analogs 
+Front-end: Ember, Angular (for admin part) 
  
 ISSUES
 https://github.com/Brain-up/brn/issues (for all)
