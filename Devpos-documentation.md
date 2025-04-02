@@ -33,7 +33,7 @@
     2. [Interactive Shell](#interactive-shell)
 11. [Further Resources](#further-resources)
 
-### Current pipe line
+### Current pipeline
 The project uses a CI/CD pipeline to automate builds, tests, and deployments via GitHub Actions. The configuration is stored in the workflow file: [docker-build-push-redeploy.yml](https://github.com/Brain-up/brn/blob/master/.github/workflows/docker-build-push-redeploy.yml).
 
 The pipeline handles Docker image builds, pushing to a registry, and redeploying instances when changes are detected.
