@@ -1,5 +1,3 @@
-# Table of Contents
-
 1. [Current Pipeline](#current-pipeline)
 2. [Step-by-Step Guide for Setting Up New Server](#step-by-step-guide-for-setting-up-new-server)
    1. [Create New Server](#1-create-new-server)
