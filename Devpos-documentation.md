@@ -9,10 +9,6 @@
    1. [View Running Containers](#1-view-running-containers)
    2. [View Logs](#2-view-logs)
 4. [Overview of Available Dockerfiles](#overview-of-available-dockerfiles)
-   1. [Dockerfile](#dockerfile)
-   2. [Dockerfile_frontend](#dockerfile_frontend)
-   3. [Dockerfile_frontend_with_tls](#dockerfile_frontend_with_tls)
-   4. [Dockerfile_test](#dockerfile_test)
 5. [Building and Running the Application Locally](#building-and-running-the-application-locally)
    1. [Clone the Repository](#1-clone-the-repository)
    2. [Build the Docker Image](#2-build-the-docker-image)
@@ -29,7 +25,7 @@
 10. [Troubleshooting](#troubleshooting)
     1. [Logs](#logs)
     2. [Interactive Shell](#interactive-shell)
-11. [Further Resources](#further-resources)
+11. [Additional Resources](#additional-resources)
 
 ### Current pipeline
 The project uses a CI/CD pipeline to automate builds, tests, and deployments via GitHub Actions. The configuration is stored in the workflow file: [docker-build-push-redeploy.yml](https://github.com/Brain-up/brn/blob/master/.github/workflows/docker-build-push-redeploy.yml).
