@@ -11,6 +11,8 @@
 - [Server Logs and Monitoring](#server-logs-and-monitoring)
   - [View Running Containers](#view-running-containers)
   - [View Logs](#view-logs)
+  - [Debugging Multiple Containers](#debugging-multiple-containers)
+  - [Additional Debugging Tips](#additional-debugging-tips)
 - [Overview of Available Dockerfiles](#overview-of-available-dockerfiles)
 - [Building and Running the Application Locally](#building-and-running-the-application-locally)
   - [Clone the Repository](#clone-the-repository)
