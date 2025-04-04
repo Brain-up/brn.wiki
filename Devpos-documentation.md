@@ -72,18 +72,71 @@ sudo apt install docker-compose
 - Review logs with **docker logs brn**  
 
 ### Server Logs and Monitoring
-
-For debugging and checking the application state:
+To monitor and debug the application, you’ll need to inspect the logs and running containers. This will help you ensure everything is running smoothly and troubleshoot any issues that arise.
 
 #### View Running Containers
 ```bash
 docker ps -a
 ```
+This will list all containers, including ones like *brn*, *brn_fe*, and *brn_db_brn_1*, which are essential for the system to function properly.
 
 #### View Logs
+Use the following command to view logs from a specific container:
+
+```bash
+docker logs <container_name>
+```
+
+For example, to view logs for the main application container (brn), you can run:
 ```bash
 docker logs brn
 ```
+
+However, depending on the issue, it can be helpful to focus on error messages. You can use the grep command to filter the logs and search for specific keywords like “ERROR”:
+```bash
+docker logs brn | grep ERROR
+```
+
+This will display only the lines that contain the word “ERROR”, helping you quickly identify issues in the logs. You can replace “ERROR” with other terms like “WARNING” or “INFO” based on the kind of logs you’re looking for.  
+
+#### Debugging Multiple Containers
+Since the system involves multiple containers, it’s important to check the logs for other related containers, such as:  
+**- brn_fe:** The frontend container  
+**- brn_db_brn_1:** The database container  
+
+For instance, to view the logs of the frontend container, use:
+```bash
+docker logs brn_fe
+````
+
+Similarly, for database logs, run:  
+```bash
+docker logs brn_db_brn_1
+```
+
+This way, you can debug issues related to specific parts of the system (e.g., frontend, database, or application).
+
+#### Additional Debugging Tips
+1. Interactive Shell: If you need to troubleshoot within a container, you can open an interactive shell:
+```bash
+docker exec -it <container_name> /bin/bash
+```
+
+This allows you to run commands directly inside the container, which can be useful for inspecting configuration files, environment variables, or running tests.  
+
+2. Tail Logs: For real-time monitoring of log output, you can “tail” the logs. This will show new log entries as they are added:
+```bash
+docker logs -f brn
+```
+
+The -f flag keeps the logs open, so you can monitor them continuously, which is especially useful during debugging sessions.  
+
+3. Check Container Health: Sometimes, the issue might be related to a container’s health. You can inspect the container’s health status using:
+```bash
+docker inspect --format '{{json .State.Health}}' <container_name>
+```
+
+This can help you identify if the container has failed any health checks.
 
 ### Overview of Available Dockerfiles
 The repository contains several Dockerfiles, each serving a specific purpose:  
