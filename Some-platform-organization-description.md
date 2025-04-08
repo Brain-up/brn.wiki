@@ -12,6 +12,7 @@
 ![image](https://github.com/user-attachments/assets/7faf98dd-e59d-483b-8053-6ed6b5a44bb2)
 
 * Exercise/Task : contains the Step-by-step Listen, Repeat and Solve steps be listening and chose the right answer.
+Now application contains about 3200 different exercises in Russian and English languages! 
 ![image](https://github.com/user-attachments/assets/4fee9b88-3abe-4587-a724-ffa8ca06b92f)
 
 ![image](https://github.com/user-attachments/assets/b6bcfc10-6e77-4b23-bb8f-ab83e2c135e7)
