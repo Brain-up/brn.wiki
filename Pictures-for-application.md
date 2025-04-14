@@ -4,6 +4,7 @@
 * Daria Listopadova (https://t.me/Ddarrrr)
 
 Instrument for picture creation: https://www.recraft.ai/ 
+Great thanks for that amazing job!
 
 2. other word pictures we get here:
 
