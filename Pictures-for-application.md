@@ -2,6 +2,7 @@
 * Sofia Kondratieva (https://t.me/Sofiiikondrateva)
 * Natalia Nevinnaya (https://t.me/itstatosha)
 * Daria Listopadova (https://t.me/Ddarrrr)
+
 Instrument for picture creation: https://www.recraft.ai/ 
 
 2. other word pictures we get here:
