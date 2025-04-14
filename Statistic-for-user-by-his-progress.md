@@ -11,16 +11,16 @@ It is located here:
 
 for color now we have such properties:
 
-brn.statistics.progress.day.status.bad.minimal=0
-brn.statistics.progress.day.status.bad.maximal=15
-brn.statistics.progress.day.status.good.minimal=15
-brn.statistics.progress.day.status.good.maximal=20
-brn.statistics.progress.day.status.great.minimal=20
-brn.statistics.progress.day.status.great.maximal=1440
+* brn.statistics.progress.day.status.bad.minimal=0
+* brn.statistics.progress.day.status.bad.maximal=15
+* brn.statistics.progress.day.status.good.minimal=15
+* brn.statistics.progress.day.status.good.maximal=20
+* brn.statistics.progress.day.status.great.minimal=20
+* brn.statistics.progress.day.status.great.maximal=1440
 
-brn.statistics.progress.week.status.bad.minimal=0
-brn.statistics.progress.week.status.bad.maximal=5
-brn.statistics.progress.week.status.good.minimal=5
-brn.statistics.progress.week.status.good.maximal=6
-brn.statistics.progress.week.status.great.minimal=6
-brn.statistics.progress.week.status.great.maximal=8
+* brn.statistics.progress.week.status.bad.minimal=0
+* brn.statistics.progress.week.status.bad.maximal=5
+* brn.statistics.progress.week.status.good.minimal=5
+* brn.statistics.progress.week.status.good.maximal=6
+* brn.statistics.progress.week.status.great.minimal=6
+* brn.statistics.progress.week.status.great.maximal=8
