@@ -12,4 +12,6 @@ Front-end: Ember, Angular (for admin part)
 ISSUES
 https://github.com/Brain-up/brn/issues (for all)
 
+After start application locally you can check it run GET http://localhost:8081/api/contributors
+
 ![image](https://github.com/Brain-up/brn/assets/15213856/e4e3feb9-7cf5-45a2-a945-cba92ccc8afb)
